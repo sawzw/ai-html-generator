@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI HTML Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>✨ AI HTML Generator</h1>
+    </header>
+    <main>
+        <section class="input-section">
+            <div class="input-container">
+                <div class="api-key-container">
+                    <label for="api-key">Gemini API Key</label>
+                    <input type="password" id="api-key" placeholder="Paste your API Key here"
+                        value="AIzaSyD7vnK3DHvfo3mup6YGflnAGogjMIp1ao0">
+                    <a href="https://aistudio.google.com/app/apikey" target="_blank" class="api-link">Get API Key</a>
+                </div>
+                <label for="prompt-input">Describe your website...</label>
+                <textarea id="prompt-input"
+                    placeholder="e.g., A landing page for a coffee shop with a hero image and a menu section..."></textarea>
+                <button id="generate-btn">Generate Code 🚀</button>
+            </div>
+        </section>
+        <section class="output-section">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="preview">Preview</button>
+                <button class="tab-btn" data-tab="code">Code</button>
+            </div>
+            <div class="tab-content">
+                <div id="preview-container" class="active">
+                    <iframe id="preview-frame"></iframe>
+                </div>
+                <div id="code-container">
+                    <pre><code id="generated-code"></code></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
